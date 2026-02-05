@@ -1,0 +1,26 @@
+form{
+
+    background-color:#FDFD96;
+    padding:auto;
+    width:auto;
+    margin: auto;
+    border-radius: 30px;
+    text-align:center;
+    font-size: x-large;
+    display:block;
+    color:#8e8c8c ;
+    height: auto;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+h1{
+    text-align: center;
+}
+
+
+body{
+    background-color:lavender;
+    image-rendering: crisp-edges;
+    text-align: center;
+
+}
